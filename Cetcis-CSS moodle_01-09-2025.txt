@@ -1,0 +1,1261 @@
+/* Estilo para textos académicos: clase "textos" */
+.textos {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  text-align: justify;
+  color: #212529;
+  margin: 1rem 0; /* margen arriba y abajo */
+  display: block;
+}
+
+
+
+.textos-check {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin: 0;              /* Sin margen para no duplicar espacios */
+  padding-top: 0.15rem;   /* Ajusta verticalmente el texto respecto al checkbox */
+  color: #212529;
+  text-align: justify;
+}
+
+
+.form-check {
+  margin-bottom: 1.5rem;
+}
+
+
+
+
+
+.modal-img-bg {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-img-bg.show {
+  display: flex;
+}
+
+.modal-img-bg img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.modal-close {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+  z-index: 10000;
+  background: transparent;
+  border: none;
+}
+
+.zoomable-img {
+  max-width: 100%;
+  border-radius: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Estilo para encabezados de módulo o sección: clase "encabezados" */
+.encabezados {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: #142580;
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+  line-height: 1.2;
+}
+
+
+
+/* Listas de bullets */
+.listas {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: #212529;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  list-style-type: disc;
+}
+
+.listas li {
+  margin-bottom: 0.75rem; /* Espacio entre cada ítem */
+}
+
+/* Para evitar espacio extra después del último ítem */
+.listas li:last-child {
+  margin-bottom: 0;
+}
+
+
+
+/* Listas ordenadas con números */
+.listas-ordenadas {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: #212529;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  list-style-type: decimal; /* Numeración 1, 2, 3... */
+}
+
+.listas-ordenadas li {
+  margin-bottom: 0.75rem; /* Espacio entre ítems */
+}
+
+.listas-ordenadas li:last-child {
+  margin-bottom: 0;
+}
+
+
+
+/* Estilo para TÍTULOS (secciones principales) */
+.titulos {
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #142580;
+  margin: 3rem 0 1.5rem 0;
+  text-align: left;
+}
+
+.titulos small {
+  display: block;
+  font-size: 1.125rem; /* Igual al texto base (≈18px) */
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-family: 'Source Sans Pro', sans-serif; /* Asegura misma fuente */
+}
+
+.titulos h2 {
+  font-size: 3rem; /* ≈48px */
+  font-weight: 700;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.15;
+}
+
+.titulos hr {
+  border: 0;
+  border-top: 6px solid #00bde3; /* Celeste PUCE */
+  width: 250px;
+  margin: 0;
+}
+
+
+/* Caja informativa con ícono fijo en la esquina superior izquierda */
+.caja_informativa {
+  background-color: #e0f7fd; /* celeste claro más visible */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin: 2rem 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+.caja_informativa i {
+  font-size: 2.5rem;
+  color: #142580;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.caja_informativa .contenido {
+  font-size: 1.125rem;
+  text-align: justify;
+  line-height: 1.9;
+  color: #212529;
+  flex: 1;
+}
+
+.caja_informativa .contenido p {
+  margin: 0 0 0.75rem 0;
+}
+
+
+
+/* === Carrusel PUCE: versión final sin desbordes === */
+.carusel-puce {
+  position: relative;
+  max-width: 100%;
+  margin: 2rem auto;
+  overflow: hidden; /* Evita el scroll horizontal */
+  z-index: 1;
+  display: flex;
+  padding-bottom: 2rem;
+
+}
+
+.carusel-puce .carousel-inner {
+  overflow: hidden; /* Evita scroll interno horizontal */
+  position: relative;
+  display: flex;
+  padding: 0 3.5rem; /* espacio para los botones */
+
+}
+
+
+.carusel-puce .carousel-item > div {
+  width: 80%;
+  margin: 0 auto;
+}
+
+
+/* Mostrar solo la slide activa */
+.carusel-puce .carousel-item {
+  text-align: center;
+  transition: transform 0.3s ease, opacity 0.6s ease;
+  height: auto !important; /* Asegura que crece según contenido */
+  overflow: visible;
+}
+
+.carusel-puce .carousel-item.active,
+.carusel-puce .carousel-item-next,
+.carusel-puce .carousel-item-prev {
+  display: block;
+}
+
+/* Botones de navegación mejorados */
+.carusel-puce .carousel-control-prev,
+.carusel-puce .carousel-control-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #142580;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  z-index: 10;
+  opacity: 0.95;
+  border: none;
+}
+
+/* Botones pegados al borde interno */
+.carusel-puce .carousel-control-prev {
+  left: 0.5rem;
+}
+.carusel-puce .carousel-control-next {
+  right: 0.5rem;
+}
+
+.carusel-puce h5 {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #142580;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.carusel-puce p {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #333333;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+
+
+
+/* === Estilo para tarjetas frontales solo con texto === */
+.card-flip-front.titulo-centrado {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #142580;
+  padding: 1.5rem;
+  background-color: #f0f4ff;
+  border-radius: 0.5rem;
+}
+
+.card-back-con-lista {
+  flex-direction: column;
+  align-items: flex-start; /* Alinea a la izquierda horizontalmente */
+  justify-content: flex-start; /* Alinea arriba verticalmente */
+  text-align: justify;
+  overflow-y: auto; /* Por si el contenido se extiende */
+}
+
+
+
+
+/* === Card Flip PUCE: Tarjeta giratoria interactiva === */
+.card-flip-container {
+  perspective: 1000px;
+  width: 100%;
+  height: auto;
+  max-width: 100%; 
+  margin: 1.5rem auto;
+  cursor: pointer;
+  display: flex;              /* ✅ CENTRADO */
+  justify-content: center;   /* ✅ Eje horizontal */
+  align-items: center;
+}
+
+.card-flip {
+  width: 25rem;
+  aspect-ratio: 2/3;;
+  position: flex;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card-flip-container.flipped .card-flip {
+  transform: rotateY(180deg);
+}
+
+.card-flip-front,
+.card-flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.1);
+}
+
+.card-flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-flip-back {
+  background-color: #e9f4fc;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.card-flip-back p {
+  font-size: 1.125rem;
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #142580;
+  line-height: 1.6;
+  margin: 0;
+  word-wrap: break-word;
+}
+
+.card-flip-back ul {
+  font-size: 1.125rem;
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #142580;
+  line-height: 1.6;
+  margin: 0;
+  padding-left: 1.25rem; /* Sangría estándar para listas */
+  list-style-type: disc; /* Puedes cambiar a 'none' si no quieres viñetas */
+  word-wrap: break-word;
+  text-align: left;
+}
+
+
+
+/* === Tabla que se selecciona === */
+
+/* === Contenedor general === */
+.custom-tab-container {
+  margin: 2rem auto;
+  max-width: 100%;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+/* === Navegación de pestañas === */
+.custom-nav-tabs {
+  border-bottom: none;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+.custom-nav-tabs::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.custom-tab {
+  background-color: #eef1f9;
+  border: 1px solid #d0d7ef;
+  border-bottom: none;
+  border-radius: 0.5rem 0.5rem 0 0;
+  padding: 0.75rem 1.25rem;
+  font-weight: 500;
+  font-size: 1.125rem;
+  color: #999999;
+  opacity: 0.7;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.custom-tab:hover {
+  background-color: #e4ebff;
+  opacity: 0.5;
+  color: #142580;
+}
+
+.custom-tab.active,
+.custom-tab:focus,
+.custom-tab[aria-selected="true"] {
+  background-color: #ffffff;
+  border-color: #142580;
+  color: #142580;
+  font-weight: 600;
+  opacity: 1;
+  position: relative;
+  z-index: 2;
+}
+
+/* === Contenido de pestañas === */
+.custom-tab-content {
+  background-color: #ffffff;
+  border: 1px solid #cbd3f1;
+  border-radius: 0 0 0.5rem 0.5rem;
+  padding: 1.5rem;
+  margin-top: -1px;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: #333333;
+}
+
+/* === Texto general === */
+.custom-tab-content p {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+/* === Créditos y textos secundarios === */
+.custom-tab-content small {
+  font-size: 0.9rem;
+  color: #666666;
+  display: block;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+/* === Imagenes === */
+.custom-tab-content img {
+  display: block;
+  margin: 2rem auto 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* Subrayado azul oscuro para pestaña activa */
+.custom-tab.active::after,
+.custom-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 80%;
+  height: 3px;
+  background-color: #142580;
+  border-radius: 2px 2px 0 0;
+}
+
+
+
+/* === Botones === */
+.boton-informativo-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.boton-informativo-container .textos {
+  flex: 1 1 60%;
+  margin: 0;
+  text-align: left;
+}
+
+.boton-informativo {
+  background-color: #142580;
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.page-header-headings h1 {
+    display: none !important;
+}
+
+:target {
+  scroll-margin-top: 20vh; /* Ajusta este valor según el alto de tu navegación horizontal */
+}
+
+
+
+/*********** nuevo css para moocs**********/
+.video-container { position: relative; padding-top: 56.25%; background-color: #222222; }
+.video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.video-container video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+  button[aria-expanded="true"] .fas.fa-chevron-down, a[aria-expanded="true"] .fas.fa-chevron-down {
+        transform: rotate(180deg); /* Rota el ícono */
+    }
+
+button .fas { transition: transform 0.3s ease; }
+.courseindex .icon { color: #000!important;}
+.media-body {padding-left: 10px;}
+
+
+
+.blockquote-footer { background: transparent!important; }
+
+.texto-recurso, .texto-recurso a{ line-height: 1em; font-size:0.8rem!important;  }
+ol ol, ul ul, ol ul, ul ol { margin-bottom: 1.2rem; margin-left:1.2rem; }
+.small{ font-size: 0.79rem; }
+.btn:focus, .btn.focus {box-shadow:none;}
+
+.me-2{margin-right: 10px;}
+/* color rosa : #f72587 */
+/* color cyan : #0bbbef */ 
+
+.drawer-right-toggle { display: block !important; }
+.botonera{ display:none!important}
+.card-section-leftnav, .card-section-rightnav, .assessment { background:#f72587!important; }
+.card-section-leftnav a:hover, .card-section-rightnav a:hover { background:#fff!important; border: 1px solid #f72587; color: #f72587!important}
+
+
+/* Contenedor principal con diseño responsive */
+#page.drawers .main-inner,
+.container-fluid,
+#region-main {
+    width: 100%;
+    max-width: 1140px;     /* Límite en pantallas grandes */
+    margin: 0 auto;        /* Centra el contenido horizontalmente */
+    padding-left: 0rem;
+    padding-right: 0rem;
+    box-sizing: border-box;
+}
+
+/* Ajustes para pantallas medianas */
+@media (max-width: 991.98px) {
+    #page.drawers .main-inner,
+    .container-fluid,
+    #region-main {
+        max-width: 95%;    /* Más flexibilidad en tablets */
+    }
+}
+
+/* Ajustes para pantallas pequeñas (móviles) */
+@media (max-width: 575.98px) {
+    #page.drawers .main-inner,
+    .container-fluid,
+    #region-main {
+        max-width: 100%;
+        padding-left: 0rem;
+        padding-right: 0rem;
+    }
+}
+
+.prevsection a, .nextsection a{
+background: rgba(0,106,180,1)!important;
+color: #fff;
+padding: 0 10px;
+}
+
+.prevsection, .nextsection{
+padding: 0 20px!important;
+}
+.prevsection a, .nextsection a{
+background: hsl(225, 70%, 32%)!important;
+color: #fff;
+border-radius: 20px;
+text-decoration: none;
+}
+
+.prevsection a:hover, .nextsection a:hover{
+background: rgb(255, 255, 255)!important;
+color: hsl(225, 70%, 32%);
+border: 2px solid hsl(225, 70%, 32%);
+border-radius: 20px;
+}
+
+/*icono para menu hijos*/
+.haschilds a::before{
+font-family: 'FontExducereProLight';
+  content: "\f138"; /* Código Unicode del ícono `fa-chevron-circle-right` */
+}
+
+body{  
+font-family: Verdana;
+    font-size: 1rem;
+    color: #222222;
+    line-height: 1.5em;
+background-color: #ffffff!important;
+}
+
+
+/* Cambiar el icono PDF al nuevo icono */
+.activityicon[src*="pdf"] {
+    content: url('https://cdn-icons-png.flaticon.com/512/664/664977.png');
+    width: 35px; /* Ajusta el tamaño según lo necesites */
+    height: 35px; /* Ajusta el tamaño según lo necesites */
+}
+
+
+/* Cambiar el icono de Excel al nuevo icono */
+.activityicon[src*="spreadsheet"], 
+.activityicon[src*="excel"], 
+.activityicon[src*="xls"], 
+.activityicon[src*="xlsx"] {
+    content: url('https://cdn-icons-png.flaticon.com/512/732/732089.png'); /* Puedes cambiar el ícono si prefieres otro */
+    width: 35px;  /* Ajusta el tamaño según lo necesites */
+    height: 35px;
+}
+
+
+
+/* Quitar icono dañado */
+img[src*="theme/image.php/puce/core/"][src*="expandedchevron"] {
+    display: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* JEFF CAPIBARA */
+
+/*--------------bannerfloat-----------*/
+.bannerfloat {
+	max-width: 1200px;
+    width: 100%;
+	min-height: 300px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    
+
+}
+
+.bannerfloat--fondo{
+	animation: gradient 15s ease infinite;
+
+}
+
+
+.bannerfloat .avatar {
+	transform: translatey(0px);
+	animation: float 5s ease-in-out infinite;
+	img { width: 100%; height: auto; }
+
+}
+
+
+/*----boton dropdown----*/
+.dropdown-toggle{
+border: 1px solid #ffffff;
+background-color: #ffffff;
+color: white;
+}
+
+
+.dropdown-toggle: hover{
+background-color: white;
+color: #ffffff;
+text-decoration:none;
+}
+
+
+.dropdown-toggle::after {
+  content: " ▼";
+}
+
+.bannerfloat .info h3, .bannerfloat .info h5{
+    color:white;
+}
+
+@keyframes float {
+	0% {
+		transform: translatey(0px);
+	}
+	50% {
+		transform: translatey(-20px);
+	}
+	100% {
+		transform: translatey(0px);
+	}
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+@media only screen and (max-width: 768px) {
+    .bannerfloat{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+.mod-indent-outer{
+padding:0!important;
+}
+
+
+/*----Estilos prototipo 2022----*/
+/*Títulos*/
+.titmod-container {
+  display: flex;
+  justify-content: start;
+  align-items:center;
+}
+.titmod-container .box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+flex:1;
+}
+.titmod-container .box .title {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  /*height: 50px;*/
+height: 100%;
+}
+.titmod-container .box .title .block {
+  width: 0%;
+  height: inherit;
+  position: absolute;
+  animation: mainBlock2 2s cubic-bezier(0.74, 0.06, 0.4, 0.92) forwards;
+  display: flex;
+border-radius:8px;
+}
+@keyframes mainBlock2 {
+  0% {
+    width: 0%;
+    left: 0;
+  }
+  100% {
+    width: 100%;
+    left: 0;
+  }
+}
+.titmod-container .box .title h1 {
+display:flex;
+align-items:center;
+  /*font-family: 'Poppins';Poner fuente*/
+  color: white;
+  /*font-size: 19px;*/
+font-size:1rem;
+  -webkit-animation: mainFadeIn 2s forwards;
+  -o-animation: mainFadeIn 2s forwards;
+  animation: mainFadeIn 2s forwards;
+  animation-delay: 1.6s;
+  opacity: 0;
+  position: relative;
+justify-content:space-between;
+width:100%;
+    padding:  0px 10px;
+    margin: 0;
+}
+.titmod-container .box .title h1 span {
+cursor: pointer;
+padding: 7px 10px;
+    border-radius: 5px;
+  color: #1A96D4;
+  /*font-size: 15px;*/
+ background-color:white
+}
+
+
+.titulares-container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.titulares-container .box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.titulares-container .box .title {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 75px;
+}
+
+.titulares-container .box .title .block {
+  width: 100%;
+  height: inherit;
+  position: absolute;
+  background-color: #2664cf;
+  display: flex;
+}
+
+.titulares-container .box .title h1 {
+  display: flex;
+  align-items: center;
+  color: #333;
+  font-size: 1.2rem;
+  opacity: 1;
+  position: relative;
+}
+
+.titulares-container .box .title h1 span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #2664cf;
+  margin-left: 5px;
+  margin-top: -10px;
+  position: absolute;
+  bottom: 13px;
+  right: -12px;
+}
+
+
+
+
+
+
+
+
+
+
+/*----Etiqueta 4.1 código-----*/
+
+.etiqueta-html {
+            display: flex;
+            align-items: flex-start;        
+        }
+
+        .etiqueta-html .etiqueta-html--texto {
+            background: #004084;
+            height: 62px;
+            color: white;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-transform: uppercase;
+            font-weight:bold;
+            /*font-family: 'Poppins';*/
+            font-size: 19px;
+            min-width:180px;
+font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+        }
+        .etiqueta-html img{
+            height:62px;
+            margin-left:-1px;
+        }
+/*estilos para boton*/
+.btn-avanzar {
+    display: inline-block;
+    padding: 10px;
+    background-color: #00a0dd;
+    margin: 0 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial,Helvetica,sans-serif;
+    border: 2px solid #00a0dd;
+    transition: 0.5s;
+}
+
+
+
+
+
+/*----Linea azul----*/
+
+.format-tiles .course-content li.activity.label h1, .format-tiles .course-content .section li.activity.label h2, .format-tiles .course-content li.activity.label h3, .format-tiles .course-content li.activity.label h4, .format-tiles .editor_atto_content_wrap h1, .format-tiles .editor_atto_content_wrap h2, .format-tiles .editor_atto_content_wrap h3, .format-tiles .editor_atto_content_wrap h4 {
+
+font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+
+
+}
+
+
+
+/*------Estilos actividades para DI------*/
+
+h4, .h4, .h-regular-4, .h-semibold-4, .h-bold-4, .h-exbold-4{
+font-size: 1rem!important;
+}
+
+.activity-item:not(.activityinline){
+padding:1.25rem!important;
+}
+
+.activityiconcontainer{
+height: 45px;
+width: 45px;
+}
+
+h5, .h5, .h-regular-5, .userprofile .profile_tree .node_category.card a, .userprofile .profile_tree .node_category.card dl dd, .h-semibold-5, .userprofile .profile_tree .node_category.card dl dt, .h-bold-5, .h-exbold-5 {
+font-size: 1rem!important;
+}
+
+
+
+
+
+
+
+/* Omar */
+
+/* Fondo blanco para los contenedores principales */
+body, .container, .region-main, .block, .card, .modal-content {
+    background-color: white !important;
+}
+
+
+body:not(.loginpage) #page,
+body:not(.loginpage) #region-main-box,
+body:not(.loginpage) .path-mod-page {
+    background-color: #ffffff !important;
+}
+
+/* Fondo blanco para áreas específicas de Moodle */
+body.loginpage #page,
+body.loginpage #region-main-box,
+body.loginpage .path-mod-page {
+    background-color: initial !important;
+}
+
+
+
+/* Cambiar color del texto del menú principal al pasar el mouse */
+.navbar-nav .nav-link:hover, .navbar-nav .nav-item:hover {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* Asegurarse de que el color de fondo del elemento del menú no cambie al pasar el mouse */
+.navbar-nav .nav-link:hover, .navbar-nav .nav-item:hover {
+    background-color: inherit !important;
+}
+
+/* Estilo para todos los botones */
+.btn {
+    border-radius: 10px !important; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important; /* Sombra tenue */
+    transition: all 0.3s ease; /* Transición suave para hover */
+}
+
+/* Estilo para los botones al pasar el mouse */
+.btn:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2) !important; /* Sombra más intensa en hover */
+}
+
+/* Eliminar los bordes alrededor de las actividades en los cursos */
+.activity-item {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    margin-bottom: 5px; /* Espacio entre actividades, si es necesario */
+}
+
+#courseindex .courseindex-section-title a {
+    text-decoration: none !important; /* Elimina cualquier decoración de texto */
+    white-space: nowrap; /* Evita el salto de línea */
+}
+
+/* Estilo para los títulos de sección del menú #courseindex */
+#courseindex .courseindex-section-title {
+    background-color: #142580 !important; /* Cambia este color al que desees */
+    color: #ffffff !important; /* Color del texto */
+    padding: 10px; /* Ajusta el espaciado interno */
+    border-radius: 5px; /* Bordes redondeados */
+    display: block; /* Hace que el elemento ocupe todo el ancho disponible */
+    text-decoration: none; /* Elimina la decoración del texto */
+    margin-bottom: 10px; /* Espacio inferior entre elementos */
+    text-align: center; /* Centra el texto dentro del elemento */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el elemento */
+    transition: background-color 0.3s ease; /* Transición suave para el cambio de color de fondo */
+    border: none; /* Elimina el borde */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/* Estilo cuando el título de la sección está activo o seleccionado */
+#courseindex .courseindex-section-title[aria-selected="true"] {
+    background-color: #0D47A1 !important; /* Cambia este color al que desees */
+    font-weight: bold; /* Texto en negrita */
+}
+
+
+
+
+/* Especificar estilo para el botón dropdown-toggle */
+.btn.dropdown-toggle {
+    color: #142580 !important; /* Color del texto */
+    font-weight: bold !important; /* Negrita */
+    background-color: white !important; /* Fondo blanco */
+}
+
+/* Estilo para el botón dropdown-toggle cuando el menú está abierto */
+.btn.dropdown-toggle[aria-expanded="true"] {
+    color: white !important; /* Color del texto blanco */
+    background-color: #142580 !important; /* Fondo azul */
+}
+
+/* Selecciona el botón específico y aplica el color del texto */
+#yui_3_17_2_1_1722871830706_59 {
+    color: #142580 !important; /* Color del texto */
+    font-weight: bold !important; /* Negrita */
+}
+
+/* Selecciona el botón específico cuando está expandido y aplica los colores invertidos */
+#yui_3_17_2_1_1722871830706_59[aria-expanded="true"] {
+    color: white !important; /* Color del texto blanco */
+    background-color: #142580 !important; /* Fondo azul */
+}
+
+
+
+/* Especificar estilo para el botón de agregar */
+.add-menu {
+    color: #142580 !important; /* Color del texto */
+    font-weight: bold !important; /* Negrita */
+    background-color: white !important; /* Fondo blanco */
+}
+
+/* Estilo para el botón de agregar cuando el menú está abierto */
+.add-menu[aria-expanded="true"] {
+    color: white !important; /* Color del texto blanco */
+    background-color: #142580 !important; /* Fondo azul */
+}
+
+
+
+
+/* Estilo para todos los botones de menú de acción en la sección de calificaciones */
+div.action-menu .dropdown-toggle {
+    color: #142580 !important; /* Cambia el color del texto a #142580 */
+    background-color: transparent !important; /* Establece el fondo como transparente */
+    border: none !important; /* Elimina cualquier borde alrededor del botón */
+}
+
+/* Estilo para el texto dentro del menú desplegable de acción */
+div.action-menu .dropdown-menu .dropdown-item .menu-action-text {
+    color: #142580 !important; /* Cambia el color del texto de los elementos del menú desplegable */
+}
+
+/* Opcional: Estilo cuando se pasa el mouse sobre el botón */
+div.action-menu .dropdown-toggle:hover {
+    background-color: rgba(0, 0, 0, 0.1) !important; /* Cambia el fondo al pasar el mouse si se desea */
+}
+
+
+/*nav4*/
+
+#navbloque4 {
+  width: 100%;
+}
+#navbloque4 ul {
+overflow:hidden;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0;
+  height: 118px;
+  /*background-color: #fff; si fuera 1 solo color*/
+  font-size: 0px;
+}
+#navbloque4 ul:hover li {
+  width: 24%;
+}
+#navbloque4 ul li {
+  display: inline-block;
+  float: left;
+  width: 25%;
+  -moz-transition: all 0.1s;
+  -o-transition: all 0.1s;
+  -webkit-transition: all 0.1s;
+  transition: all 0.1s;
+  text-align: center;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+ /* text-shadow: 0px 1px 3px white; para sombra de texto pero no queda
+  border-right: thin solid lightgray; para bordes si es monocromatico*/
+}
+#navbloque4 ul li:last-child {
+  border-right: none;
+}
+#navbloque4 ul li:hover {
+  background: #e6e6e6;
+  width: 28%;
+  -moz-box-shadow: inset 10px 10px 10px -10px rgba(0, 0, 0, 0.3), inset -10px 10px 10px -10px rgba(0, 0, 0, 0.3);
+  -webkit-box-shadow: inset 10px 10px 10px -10px rgba(0, 0, 0, 0.3), inset -10px 10px 10px -10px rgba(0, 0, 0, 0.3);
+  box-shadow: inset 10px 10px 10px -10px rgba(0, 0, 0, 0.3), inset -10px 10px 10px -10px rgba(0, 0, 0, 0.3);
+}
+#navbloque4 ul li a {
+  display: block;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  padding-top: 19px;
+  height: 118px;
+  text-decoration: none;
+  font-size: 38px;
+  color: white;
+}
+#navbloque4 ul li a:visited {
+  color: white;
+}
+#navbloque4 ul li div {
+  margin-top: 5px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.fondo-section, btn-success { background: #142580!important;}
+
+
+/* Estilo base del botón con fondo azul institucional */
+.nextsection a {
+    color: #ffffff !important;
+    background-color: #1A358B;
+    padding: 10px 15px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Efecto al pasar el mouse: invertir colores */
+.nextsection a:hover {
+    color: #1A358B !important;
+    background-color: #ffffff;
+}
+
+
+
+
+
+/* Oculta el índice del curso en páginas de cursos */
+body[id^="page-course-view-"] #courseindex,
+#theme_puce-drawers-courseindex.drawer-left,
+button[data-target="theme_puce-drawers-courseindex"],
+button[aria-label="Abrir índice del curso"],
+button[title="Abrir índice del curso"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+
+
+
+
+
+
+
+/* Reduce padding interno de todos los recursos */
+li.activity .activity-item {
+    padding: 0.25rem 0.5rem !important; /* Ajusta según tu preferencia */
+}
+
+/* Elimina margen inferior entre recursos */
+li.activity {
+    margin-bottom: 0.25rem !important; /* Espaciado vertical entre elementos */
+}
+
+/* Elimina márgenes y padding internos de los contenedores comunes */
+li.activity .activity-basis,
+li.activity .activity-instance,
+li.activity .activitytitle,
+li.activity .media-body,
+li.activity .activity-info {
+    margin: 0 !important;
+    padding: 0 !important;
+}
