@@ -1,0 +1,403 @@
+.glosario{
+background:rgba(13, 110, 253, 0.2);
+border:none;
+border-radius:30px;
+}
+.mi-glosario[title]:hover {
+ cursor: help;          
+}
+
+/*#tabs-tree-start {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+.tabs-wrapper{
+position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 100vh;
+    overflow-y: auto;
+}
+.onetopic-tab-body {
+  flex: 1;
+  overflow-y: auto;
+}*/
+/*borde de img  , .cuadro-saber, cuadro-profundiza */
+.cuadro-img, .cuadro-tabla{
+border: 2px solid rgba(0, 106, 180, 1);
+border-radius: 20px;
+padding-top: 20px;
+}
+/* Margen top y bottom para contenedor*/
+.container.my-2 {
+margin: 40px 0!important;
+}
+
+.fixed-height {
+    height: 100px;
+  }
+
+/*oculta menu login en la vista de invitado*/
+.login{
+display:none;
+}
+/*ocultar datos en visata invitados*/
+.customfields-container{
+display:none;
+}
+
+.nav-item a > img {
+display:none;
+}
+/***** Inicio moodle ****/
+body{  
+ /*font-family: "Source Sans Pro", sans-serif;*/
+font-family: Verdana;
+    font-size: 1rem;
+    color: #222222;
+    line-height: 1.5em;
+background-color: #ffffff!important;
+}
+
+ol ol, ul ul, ol ul, ul ol {
+    margin-bottom: 1.2rem;
+margin-left:1.2rem;
+}
+
+.small{
+font-size: 0.79rem;
+}
+.table th, .table td {
+font-size: 0.889rem
+}
+
+/*dialog cuadro*/
+.moodle-dialogue{
+border: 1px solid rgba(0, 106, 180, 1);
+border-radius: 10px;
+}
+
+/*color de modal glosario*/
+.moodle-dialogue-hd{
+background: rgba(0, 106, 180, 1) !important;
+padding: 0.8rem!important;
+
+}
+
+.moodle-dialogue-hd h5{
+color: #fff;
+}
+
+.moodle-dialogue-hd h5::before {
+    font-family: 'FontExducereProLight';
+    content: "\f02e"; /* Código Unicode del ícono `fa-bookmark` */
+    color: #fff;
+padding: 0 10px;
+}
+
+/*icono para menu hijos*/
+.haschilds a::before{
+font-family: 'FontExducereProLight';
+  content: "\f138"; /* Código Unicode del ícono `fa-chevron-circle-right` */
+}
+
+.confirmation-message{
+color: #222222;
+font-size: 0.8rem;
+}
+.confirmation-buttons >.btn-primary{
+background: rgba(0, 106, 180, 1)!important;
+border:none;
+}
+
+.fondo-azul{
+/*background-color: #164284;*/
+background-color: rgba(0, 157, 136, 0.2);
+border-radius: 5px;
+
+}
+.fondo-intro{
+background: rgba(146, 129, 188, 0.1);
+border-radius: 5px;
+}
+.texto-recurso{
+line-height: 1em;
+font-size:0.8rem
+}
+#page{
+background-color: #ffffff!important;
+}
+.onetopic{
+padding-left: 2rem;
+background-color: #ffffff!important;
+}
+.onetopic-tab-body h1, .onetopic-tab-body h2, .onetopic-tab-body h3, .onetopic-tab-body h4, .onetopic-tab-body h5 {
+    color: rgb(22, 66, 132);
+    font-weight: 700;
+    text-align: left;
+margin: 20px 0;
+}
+.onetopic-tab-body h1 {
+    font-size: 1.602rem;
+    border-left: 5px solid rgb(0, 160, 221);
+    padding-left: 10px;
+}
+
+.onetopic-tab-body h2 {
+    font-size: 1.424rem;
+}
+
+.onetopic-tab-body h3 {
+    font-size: 1.266rem;
+}
+.onetopic-tab-body h4 {
+    font-size: 1.125rem;
+}
+.onetopic-tab-body h5 {
+    font-size: 1rem;
+}
+
+/***color titulos enlace **/
+.onetopic-tab-body h2 >a{
+color:inherit;
+pointer-events: none!important;
+}
+
+.onetopic-tab-body .single-section{
+margin: 0px;
+}
+.coursecontentcollapse3.my-3 {
+    margin-top: 0 !important; /* Anula el margen superior */
+}
+
+.format-onetopic .verticaltabs>.tabs-wrapper{ 
+border-right: none;
+}
+
+.fondo-section, .tw-bg-bluepuce-900, .bg-azul{
+  background: rgba(0, 106, 180, 1)!important;
+}
+.fondo-section i > a{
+color:#ffffff;
+pointer-events: none!important;
+}
+
+/******VIDEO******/
+.destaque-video {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .encabezado-video {
+            height: 80px;
+            background-color: #164284;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            gap: 15px;
+            border-bottom: 5px solid #aaaaaa;
+        }
+        .encabezado-video img {
+            width: 60px;
+        }
+        .encabezado-video h1 {
+            color: #fff;
+        }
+        .video-container {
+            position: relative;
+            padding-top: 56.25%;
+            background-color: #222222;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+.video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+		/*********AUDIO*****/
+        .destaque-audio {
+            background-color: #54719D;
+            margin: 45px auto;
+        }
+        .encabezado-audio {
+            height: 80px;
+            background-color: #164284;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            gap: 15px;
+            border-bottom: 5px solid #aaaaaa;
+        }
+        .encabezado-audio img {
+            height: 60px;
+        }
+        .destaque-audio audio {
+            display: block;
+            margin: 15px auto;
+            width: 90%;
+            padding: 5px 15px;
+        }
+
+/*----Etiqueta 4.1 código-----*/
+
+.etiqueta-html {
+            display: flex;
+            align-items: flex-start;        
+        }
+
+        .etiqueta-html .etiqueta-html--texto {
+            background: #004084;
+            height: 62px;
+            color: white;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-transform: uppercase;
+            font-weight:bold;
+            /*font-family: 'Poppins';*/
+            font-size: 19px;
+            min-width:180px;
+font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+        }
+        .etiqueta-html img{
+            height:62px;
+            margin-left:-1px;
+        }
+/*estilos para boton*/
+.btn-avanzar {
+    display: inline-block;
+    padding: 10px;
+    background-color: #00a0dd;
+    margin: 0 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial,Helvetica,sans-serif;
+    border: 2px solid #00a0dd;
+    transition: 0.5s;
+}
+
+#hatHeaderAgentTitle, #chatHeader{
+background: cyan;
+}
+
+.activity-info .btn {
+background: #2A678C!important;
+color: #fff;
+}
+.activity-info .btn:hover {
+background: #CEF2EF!important;
+color: #000;
+}
+.prevsection a, .nextsection a{
+background: rgba(0,106,180,1)!important;
+color: #fff;
+padding: 0 10px;
+}
+
+.prevsection, .nextsection{
+padding: 0 20px!important;
+}
+.prevsection a, .nextsection a{
+background: hsl(225, 70%, 32%)!important;
+color: #fff;
+border-radius: 20px;
+text-decoration: none;
+}
+
+.prevsection a:hover, .nextsection a:hover{
+background: rgb(255, 255, 255)!important;
+color: hsl(225, 70%, 32%);
+border: 2px solid hsl(225, 70%, 32%);
+border-radius: 20px;
+}
+
+/*Anchos para tablas*/
+table.table th.col-1 { width: 8.33334% !important; }
+table.table th.col-2 { width: 16.66667% !important; }
+table.table th.col-3 { width: 25% !important; }
+table.table th.col-4 { width: 33.33333% !important; }
+table.table th.col-5 { width: 41.66667% !important; }
+table.table th.col-6 { width: 50% !important; }
+table.table th.col-7 { width: 58.33333% !important; }
+table.table th.col-8 { width: 66.66667% !important; }
+table.table th.col-9 { width: 75% !important; }
+table.table th.col-10 { width: 83.33333% !important; }
+table.table th.col-11 { width: 91.66667% !important; }
+table.table th.col-12 { width: 100% !important; }
+
+/*check para lista ul*/
+
+check li{
+    list-style: none; /* Elimina las viñetas predeterminadas */
+  }
+.check li::marker {
+    content: "✔\00a0\00a0";  /* Reemplaza la viñeta por un check */
+    color: green;   /* Color opcional */
+    font-weight: bold;
+  }
+/*arrow para lista ul*/
+
+.arrow li{
+    list-style: none; /* Elimina las viñetas predeterminadas */
+  }
+.arrow li::marker {
+    content: "▶\00a0\00a0";  /* Reemplaza la viñeta por un check */
+    color: rgb(22,66,132);   /* Color opcional */
+    font-weight: bold;
+  }
+
+/*color verde para comentarios en secciòn codigo*/
+.remark{
+color: green;
+}
+
+/*Tamaño del modal de tour*/
+span[data-flexitour="container"] .modal-dialog {
+    width: 100%;
+ max-width: 100%;
+    margin: 0 auto;
+}
+/*imagen dentro de parrafo*/
+.float-start {
+    float: left !important;
+}
+.dropcap {
+    font-size: 4em;
+    font-weight: bold;
+    display: block;
+    float: left;
+    margin: 0.04em 0.2em 0 0;
+    color: var(--bs-gray-800);
+    line-height: 1;
+}
+
+.boton-whatsapp {
+position: fixed;
+width: 60px;
+height: 60px;
+bottom: 70px;
+right: 25px;
+background-color: #25d366;
+color: #FFF;
+border-radius: 50px;
+text-align: center;
+font-size: 30px;
+box-shadow: 1px 1px 5px rgba(0,0,0,.2);
+z-index: 100;
+transition: all .3s ease;
+}
+.wht-flotante {
+margin-top: 14px;
+}
